@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect x="2" y="2" width="60" height="60" rx="13" fill="#164e78" stroke="#2d73a8" stroke-width="1.5"/>
+  <!-- Connecting Z-sequence path -->
+  <polyline points="21,21 43,21 21,43 43,43" fill="none" stroke="#38bdf8" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Card 1 (Active/Start) -->
+  <rect x="12" y="12" width="18" height="18" rx="3.2" fill="#ffffff"/>
+  <path d="M12 15.2 A3.2 3.2 0 0 1 15.2 12 H26.8 A3.2 3.2 0 0 1 30 15.2 V17 H12 Z" fill="#38bdf8"/>
+  <rect x="15.5" y="20.5" width="11" height="2" rx="1" fill="#164e78"/>
+  <rect x="15.5" y="24.5" width="7.5" height="2" rx="1" fill="#82a5be"/>
+  <!-- Card 2 -->
+  <rect x="34" y="12" width="18" height="18" rx="3.2" fill="#ffffff"/>
+  <rect x="37.5" y="17.5" width="11" height="2" rx="1" fill="#164e78"/>
+  <rect x="37.5" y="22" width="8" height="2" rx="1" fill="#82a5be"/>
+  <!-- Card 3 -->
+  <rect x="12" y="34" width="18" height="18" rx="3.2" fill="#ffffff"/>
+  <rect x="15.5" y="39.5" width="11" height="2" rx="1" fill="#164e78"/>
+  <rect x="15.5" y="44" width="8" height="2" rx="1" fill="#82a5be"/>
+  <!-- Card 4 (Complete/Export) -->
+  <rect x="34" y="34" width="18" height="18" rx="3.2" fill="#38bdf8"/>
+  <polyline points="39,43.2 42.2,46.2 47.5,39.8" fill="none" stroke="#0f3858" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
